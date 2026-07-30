@@ -12,6 +12,8 @@ const SKIPPED_SELECTOR = [
   ".mod-header",
   ".embedded-backlinks",
   ".markdown-preview-pusher",
+  ".frontmatter",
+  ".frontmatter-container",
   ".copy-code-button",
   ".collapse-indicator",
   ".heading-collapse-indicator",

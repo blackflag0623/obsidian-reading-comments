@@ -64,7 +64,7 @@
 ## 当前限制
 
 - 仅在阅读模式中创建和显示评论。
-- 暂不支持对嵌入内容、代码块或公式添加评论。
+- 暂不支持对嵌入内容、公式或笔记属性添加评论；代码块内的文本可以评论。
 - 评论选区不能与已有评论重叠。
 
 ## 开发
@@ -150,7 +150,7 @@ When smart sizing is enabled, the popup always remains anchored directly above o
 ## Current limitations
 
 - Comments can only be created and displayed in Reading view.
-- Embedded content, code blocks, and formulas cannot currently be commented.
+- Embedded content, formulas, and note properties cannot be commented; text inside code blocks can.
 - A new comment selection cannot overlap an existing comment.
 
 ## Development

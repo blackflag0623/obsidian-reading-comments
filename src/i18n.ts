@@ -37,7 +37,7 @@ const EN_US = {
   "notice.commentDeleteFailed":
     "Failed to delete comment. Check the console.",
   "notice.unsupportedSelection":
-    "Comments are not supported on embeds, code blocks, or formulas.",
+    "Comments are not supported on embeds, formulas, or note properties.",
   "notice.overlappingSelection":
     "Comments cannot overlap. Click highlighted text to edit its comment.",
   "notice.selectionTooLong":
@@ -118,7 +118,7 @@ const ZH_CN: Record<TranslationKey, string> = {
   "notice.commentDeleted": "评论已删除。",
   "notice.commentDeleteFailed": "评论删除失败，请查看控制台。",
   "notice.unsupportedSelection":
-    "嵌入内容、代码块或公式暂不支持添加阅读评论。",
+    "嵌入内容、公式或笔记属性暂不支持添加阅读评论。",
   "notice.overlappingSelection":
     "评论不能与已有评论重叠；点击高亮文字可编辑原评论。",
   "notice.selectionTooLong": "单条评论最多可关联 {count} 个字符。",

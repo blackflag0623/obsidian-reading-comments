@@ -43,6 +43,17 @@
   outline: none;
 }
 
+pre .reading-comment-highlight,
+code .reading-comment-highlight {
+  border-radius: 0.15em;
+  margin: 0;
+  padding: 0;
+}
+
+pre .reading-comment-highlight {
+  color: inherit;
+}
+
 .reading-comments-floating {
   background: var(--background-primary);
   border: 1px solid var(--background-modifier-border);

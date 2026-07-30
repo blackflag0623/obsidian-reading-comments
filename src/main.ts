@@ -37,7 +37,7 @@ import { t } from "./i18n";
 
 const MAX_SELECTION_LENGTH = 2_000;
 const FORBIDDEN_SELECTION_SELECTOR =
-  "pre, .internal-embed, .math, canvas, iframe";
+  ".internal-embed, .math, canvas, iframe, .frontmatter, .frontmatter-container";
 
 export default class ReadingCommentsPlugin extends Plugin {
   private data: ReadingCommentsData = normalizePluginData(null);
